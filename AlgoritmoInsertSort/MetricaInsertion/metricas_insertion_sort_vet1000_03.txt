@@ -1,0 +1,5 @@
+--- Métricas de Desempenho do Insertion Sort ---
+Tamanho do vetor: 1000 elementos
+Número de trocas (deslocamentos): 249980
+Número de comparações: 250971
+Tempo de execução: 0,00826400 segundos

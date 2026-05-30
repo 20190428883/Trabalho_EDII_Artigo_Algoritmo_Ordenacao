@@ -1,0 +1,5 @@
+--- Métricas de Desempenho do Selection Sort ---
+Tamanho do Vetor: 100 elementos
+Número de trocas (deslocamentos): 97
+Número de comparações: 4950
+Tempo de execução: 0,00012030 segundos

@@ -1,0 +1,6 @@
+--- QUICK SORT ---
+Arquivo: dados500_mil.txt
+Tamanho: 500000
+Comparações: 13906652
+Trocas: 4825936
+Tempo: 0,07362860 segundos

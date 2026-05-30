@@ -1,0 +1,6 @@
+--- Métricas do BUCKET_SORT ---
+Arquivo de dados: dados5.txt
+Tamanho do vetor: 5
+Movimentações (trocas/atribuições): 15
+Comparações: 12
+Tempo de execução: 0,00016410 segundos

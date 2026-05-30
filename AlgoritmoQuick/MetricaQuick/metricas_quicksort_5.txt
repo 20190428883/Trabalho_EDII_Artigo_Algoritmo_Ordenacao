@@ -1,0 +1,6 @@
+--- QUICK SORT ---
+Arquivo: dados5.txt
+Tamanho: 5
+Comparações: 6
+Trocas: 5
+Tempo: 0,00266790 segundos

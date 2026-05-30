@@ -1,0 +1,6 @@
+--- QUICK SORT ---
+Arquivo: dados50_mil.txt
+Tamanho: 50000
+Comparações: 919808
+Trocas: 387035
+Tempo: 0,00523140 segundos

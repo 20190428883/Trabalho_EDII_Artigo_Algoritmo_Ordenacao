@@ -1,0 +1,6 @@
+--- QUICK SORT ---
+Arquivo: dados100_mil.txt
+Tamanho: 100000
+Comparações: 2052956
+Trocas: 897414
+Tempo: 0,01179640 segundos

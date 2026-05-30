@@ -1,0 +1,6 @@
+--- QUICK SORT ---
+Arquivo: dados10_mil.txt
+Tamanho: 10000
+Comparações: 151550
+Trocas: 64012
+Tempo: 0,00230140 segundos

@@ -1,0 +1,6 @@
+--- QUICK SORT ---
+Arquivo: dados1000.txt
+Tamanho: 1000
+Comparações: 10985
+Trocas: 4571
+Tempo: 0,00118250 segundos

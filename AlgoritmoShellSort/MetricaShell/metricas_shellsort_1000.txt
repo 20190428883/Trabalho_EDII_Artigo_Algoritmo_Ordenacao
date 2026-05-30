@@ -1,0 +1,6 @@
+--- Métricas de Desempenho do Shell Sort ---
+Arquivo: dados1000.txt
+Tamanho do vetor: 1000 elementos
+Número de trocas (deslocamentos): 7288
+Número de comparações: 14787
+Tempo de execução: 0,00046250 segundos

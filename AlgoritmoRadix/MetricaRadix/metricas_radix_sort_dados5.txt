@@ -1,0 +1,6 @@
+--- Métricas do RADIX_SORT ---
+Arquivo de dados: dados5.txt
+Tamanho do vetor: 5
+Movimentações (trocas/atribuições): 30
+Comparações: 50
+Tempo de execução: 0,00000830 segundos

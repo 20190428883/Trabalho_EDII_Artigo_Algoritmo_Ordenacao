@@ -1,0 +1,5 @@
+--- Métricas de Desempenho do Comb Sort ---
+Tamanho do Vetor: 100000 elementos
+Número de trocas (permutações): 739441
+Número de comparações: 4066741
+Tempo de execução: 0,03975930 segundos

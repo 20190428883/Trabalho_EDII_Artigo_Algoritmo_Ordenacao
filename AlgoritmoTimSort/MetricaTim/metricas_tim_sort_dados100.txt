@@ -1,0 +1,6 @@
+--- Métricas do TIM_SORT ---
+Arquivo de dados: dados100.txt
+Tamanho do vetor: 100
+Movimentações (trocas/atribuições): 1221
+Comparações: 992
+Tempo de execução: 0,00001290 segundos

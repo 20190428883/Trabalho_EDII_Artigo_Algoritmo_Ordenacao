@@ -1,0 +1,6 @@
+--- COCKTAIL SORT ---
+Arquivo: dados100_mil.txt
+Tamanho: 100000
+Comparações: 3749374934
+Trocas: 2504053131
+Tempo: 24,36739840 segundos

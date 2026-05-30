@@ -1,0 +1,5 @@
+--- Métricas de Desempenho do Bubble Sort ---
+Tamanho do vetor: 50000 elementos
+Número de trocas: 625015593
+Número de comparações: 1249975000
+Tempo de execução: 6,75693100 segundos

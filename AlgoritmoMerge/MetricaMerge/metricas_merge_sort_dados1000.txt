@@ -1,0 +1,6 @@
+--- Métricas do MERGE_SORT ---
+Arquivo de dados: dados1000.txt
+Tamanho do vetor: 1000
+Movimentações (trocas/atribuições): 19952
+Comparações: 8724
+Tempo de execução: 0,00008490 segundos

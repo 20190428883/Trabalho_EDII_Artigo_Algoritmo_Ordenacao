@@ -1,0 +1,5 @@
+--- GNOME SORT ---
+Tamanho: 10000
+Comparações: 50569845
+Trocas: 25279926
+Tempo: 0,10001400 s

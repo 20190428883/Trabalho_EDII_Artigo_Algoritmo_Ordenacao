@@ -1,0 +1,6 @@
+--- COCKTAIL SORT ---
+Arquivo: dados500_mil.txt
+Tamanho: 500000
+Comparações: 93721868784
+Trocas: 62506458282
+Tempo: 878,02378610 segundos

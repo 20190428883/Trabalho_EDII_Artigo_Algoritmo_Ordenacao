@@ -1,0 +1,6 @@
+--- Métricas do BUCKET_SORT ---
+Arquivo de dados: dados100.txt
+Tamanho do vetor: 100
+Movimentações (trocas/atribuições): 526
+Comparações: 502
+Tempo de execução: 0,00012450 segundos

@@ -1,0 +1,6 @@
+--- COCKTAIL SORT ---
+Arquivo: dados5.txt
+Tamanho: 5
+Comparações: 9
+Trocas: 5
+Tempo: 0,00331060 segundos

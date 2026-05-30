@@ -1,0 +1,6 @@
+--- Métricas de Desempenho do Shell Sort ---
+Arquivo: dados5.txt
+Tamanho do vetor: 5 elementos
+Número de trocas (deslocamentos): 3
+Número de comparações: 9
+Tempo de execução: 0,00130820 segundos

@@ -1,0 +1,6 @@
+--- Métricas do TIM_SORT ---
+Arquivo de dados: dados5.txt
+Tamanho do vetor: 5
+Movimentações (trocas/atribuições): 12
+Comparações: 10
+Tempo de execução: 0,00001250 segundos

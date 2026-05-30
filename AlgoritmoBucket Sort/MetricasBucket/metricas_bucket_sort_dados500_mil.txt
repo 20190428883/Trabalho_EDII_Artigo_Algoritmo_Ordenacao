@@ -1,0 +1,6 @@
+--- Métricas do BUCKET_SORT ---
+Arquivo de dados: dados500_mil.txt
+Tamanho do vetor: 500000
+Movimentações (trocas/atribuições): 89594192
+Comparações: 89590096
+Tempo de execução: 0,19311850 segundos
